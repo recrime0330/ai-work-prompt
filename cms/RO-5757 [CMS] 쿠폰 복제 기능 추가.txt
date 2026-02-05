@@ -4,6 +4,6 @@
 ‘복제’ 버튼을 클릭하면 해당 쿠폰과 동일한 옵션으로 설정된 신규 쿠폰을 생성해서 쿠폰 수정 페이지로 진입.
 생성된 쿠폰은 기준 쿠폰과 모든 옵션이 동일하지만, ‘화면 표시’는 ‘쿠폰 전용 특별 페이지에서만 확인 가능’이 선택된 상태로 생성돼.
 복제 전 확인 "선택하신 쿠폰을 복제하시겠습니까?" 알림창을 추가해줘.
-playweight mcp를 활용하여 동작이 되는지 확인해줘.
-playweight mcp를 활용할때는 http://cms.rounz-test.com/fe/coupon/onOffline/list?adminId=recrime 해당 경로가 내가 작업 요청한 페이지야. 해당 url을 사용하여 확인해줘.
-playweight mcp로 테스트하려면 cms-api를 다시 실행시켜야 해.
+playwright mcp를 활용하여 동작이 되는지 확인해줘.
+playwright mcp를 활용할때는 http://cms.rounz-test.com/fe/coupon/onOffline/list?adminId=recrime 해당 경로가 내가 작업 요청한 페이지야. 해당 url을 사용하여 확인해줘.
+playwright mcp로 테스트하려면 cms-api를 다시 실행시켜야 해.

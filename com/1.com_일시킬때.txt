@@ -1,0 +1,1 @@
+rounz-com은 rounz-api에 데이터를 요청해.

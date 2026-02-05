@@ -1,0 +1,6 @@
+작업 이후 playwright mcp로 동작이 잘 되는지 확인해줘.
+rounz-com 작업 내용을 playwright mcp로 테스트하려면 rounz-api 프로젝트를 종료했다가 다시 실행시켜야 해.
+rounz-cms 작업 내용을 playwright mcp로 테스트하려면 rounz-cms-fe 프로젝트를 종료했다가 npm start commend로 react를 다시 실행시키고 rounz-cms-api 프로젝트를 종료했다가 다시 실행시켜야 해.
+테스트가 끝나면 rounz-cms-fe, rounz-cms-api를 종료시켜.
+혹시 cms 로그인이 필요하다면 아이디는 recrime, 비밀번호는 qowoqja00! 를 사용해.
+테스트하다가 nginx 관련 에러가 발생하면 /Users/recrime/dev/rounz-base-all 디렉토리로 진입해서 ./server.sh stop을 실행하고 ./server.sh start를 실행하면 nginx 관련 오류가 없어질꺼야.

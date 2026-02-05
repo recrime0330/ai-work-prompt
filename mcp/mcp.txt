@@ -1,0 +1,27 @@
+rounz-mcp는 llm model에 넣을 목적으로 만든 mcp 서버야.
+현재 mcp 서버의 RounzApiClient를 통해서 rounz-service-api를 호출하여 검색하도록 구현되어 있어.
+이걸 mcp 서버에서 직접 db에 접근하여 동작하는 방식으로 변경하고 싶어.
+
+현재 필수로 구현되어야 하는 mcp tool은 4개야.
+1. 상품 검색
+- 검색어, 안경테/선글라스 카테고리, 정렬기준, 성별, 프레임, 모양, 색상, 최소/최대 가격, 결과개수(limit) 필터를 지원
+2. 브랜드 검색
+- 검색어, 안경테/선글라스 카테고리 필터를 지원
+3. 인기 브랜드 검색
+- 안경테, 선글라스 카테고리별로 인기 브랜드를 검색해줌
+4. 매장 검색
+- 검색어, 지역명, 위도/경도, 매장수령 가능 여부, 라운즈 렌즈 판매 여부, 라운즈 안경테 판매 여부, 라운즈 미러 사용가능 여부 필터를 지원
+나는 4개만 생각했지만 더 있었으면 좋을것 같은 mcp tool 기능을 생각해서 추가해줘.
+
+tool - service - repository 레이어 단계를 지켜서 작업해줘.
+rounz-service-api에 db 접속 정보와 내가 필요한 작업의 구현이 거의 다 있어.
+매장은 CooperateShop, Store 이렇게 2개의 이름을 사용하니까 유의해.
+네이티브쿼리를 사용하지 말고 querydsl을 사용해줘.
+
+쿼리 같은 경우에는 rounz-service-api보다 rounz-worker, rounz-cms-api에 더 깔끔한 코드가 있어,
+해당 프로젝트들을 참고해서 더 깔끔한 코드로 수정해줘.
+enum이나 프로젝트 구조도 해당 프로젝트를 참고해서 수정해줘.
+
+search_products tools에 ProductOrderKey처럼 gender, frames, shapes, colors도 자연어로 받을 수 있게 enum으로 바꿔서 처리해줘.
+지금처럼 list<interger> 방식으로 받으면 llm이 뭘 의미하는지 알지 못할꺼야.
+그리고 description에 지원하는 enum과 설명을 적어줘.

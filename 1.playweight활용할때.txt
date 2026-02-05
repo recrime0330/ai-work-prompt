@@ -1,4 +1,0 @@
-playweight mcp를 활용할때는 {URL} 해당 경로가 내가 작업 요청한 페이지야. 해당 url을 사용하여 확인해줘.
-작업 내용을 playweight mcp로 테스트하려면 cms-api를 다시 실행시켜야 해.
-테스트가 끝나면 cms-api를 종료시켜.
-혹시 cms 로그인이 필요하다면 아이디는 recrime, 비밀번호는 qowoqja00! 를 사용해.
